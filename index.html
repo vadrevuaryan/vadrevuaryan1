@@ -278,25 +278,25 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       </div>
     </div>
     <div class="index" id="index">
-      <a class="card" href="#airfilter" data-tags="cad sim">
-        <div class="thumb"><img src="assets/img/air-render.webp" width="537" height="1400" alt="Render of the liquid-based air filtration prototype" loading="lazy"></div>
-        <div class="body"><div class="meta mono"><span class="dwg">DWG 01</span><span>SolidWorks · Fluent</span></div><h3>Liquid-Based Air Filtration System</h3><p>Spinning-tube wet scrubber that catches wildfire smoke particles in a water spray, with no pump or filter.</p></div>
-      </a>
-      <a class="card" href="#curl" data-tags="sim">
-        <div class="thumb"><img src="assets/img/curl-selected-poster.webp" width="940" height="730" alt="Four-bar linkage of the preacher curl machine" loading="lazy"></div>
-        <div class="body"><div class="meta mono"><span class="dwg">DWG 02</span><span>PMKS+ · MATLAB</span></div><h3>Preacher Curl Four-Bar Linkage</h3><p>Kinematic and force study of four linkage geometries for a home curl machine.</p></div>
-      </a>
       <a class="card" href="#rocket" data-tags="cad sim">
         <div class="thumb"><img src="assets/img/rocket-assembly.webp" width="456" height="707" alt="Liquid rocket engine assembly render" loading="lazy"></div>
-        <div class="body"><div class="meta mono"><span class="dwg">DWG 03</span><span>SolidWorks</span></div><h3>Open-Cycle Liquid Rocket Engine</h3><p>Gas-generator engine with turbopumps, injector plate, combustion chamber and bell nozzle.</p></div>
+        <div class="body"><div class="meta mono"><span class="dwg">DWG 01</span><span>SolidWorks</span></div><h3>Open-Cycle Liquid Rocket Engine</h3><p>Gas-generator engine with turbopumps, injector plate, combustion chamber and bell nozzle.</p></div>
+      </a>
+      <a class="card" href="#airfilter" data-tags="cad sim">
+        <div class="thumb"><img src="assets/img/air-render.webp" width="537" height="1400" alt="Render of the liquid-based air filtration prototype" loading="lazy"></div>
+        <div class="body"><div class="meta mono"><span class="dwg">DWG 02</span><span>SolidWorks · Fluent</span></div><h3>Liquid-Based Air Filtration System</h3><p>Spinning-tube wet scrubber that catches wildfire smoke particles in a water spray, with no pump or filter.</p></div>
       </a>
       <a class="card" href="#gimbal" data-tags="cad sim">
         <div class="thumb"><img src="assets/img/gimbal-cad.webp" width="838" height="982" alt="Gimbal CAD model" loading="lazy"></div>
-        <div class="body"><div class="meta mono"><span class="dwg">DWG 04</span><span>SolidWorks · Fusion</span></div><h3>Economical Gimbal System</h3><p>3D-printed handheld camera gimbal designed to an $8.78 unit material cost.</p></div>
+        <div class="body"><div class="meta mono"><span class="dwg">DWG 03</span><span>SolidWorks · Fusion</span></div><h3>Economical Gimbal System</h3><p>3D-printed handheld camera gimbal designed to an $8.78 unit material cost.</p></div>
       </a>
       <a class="card" href="#cpu" data-tags="sim">
         <div class="thumb"><img class="cover" src="assets/img/cpu-temp-copper.webp" width="594" height="390" alt="ANSYS temperature contour around a copper heat sink" loading="lazy"></div>
-        <div class="body"><div class="meta mono"><span class="dwg">DWG 05</span><span>ANSYS Fluent</span></div><h3>CPU Heat Sink Fin Study</h3><p>CFD and thermal study of 12 fin geometry and material combinations.</p></div>
+        <div class="body"><div class="meta mono"><span class="dwg">DWG 04</span><span>ANSYS Fluent</span></div><h3>CPU Heat Sink Fin Study</h3><p>CFD and thermal study of 12 fin geometry and material combinations.</p></div>
+      </a>
+      <a class="card" href="#curl" data-tags="sim">
+        <div class="thumb"><img src="assets/img/curl-selected-poster.webp" width="940" height="730" alt="Four-bar linkage of the preacher curl machine" loading="lazy"></div>
+        <div class="body"><div class="meta mono"><span class="dwg">DWG 05</span><span>PMKS+ · MATLAB</span></div><h3>Preacher Curl Four-Bar Linkage</h3><p>Kinematic and force study of four linkage geometries for a home curl machine.</p></div>
       </a>
       <a class="card" href="#turret" data-tags="mech">
         <div class="thumb"><img class="cover" src="assets/img/turret-build.webp" width="1050" height="1400" alt="Built turret prototype on the bench" loading="lazy"></div>
@@ -316,10 +316,38 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
 
 <section class="wrap" aria-label="Project details">
 
+  <article class="case" id="rocket" data-tags="cad sim">
+    <div class="case-top">
+      <div>
+        <p class="label">DWG 01</p>
+        <h3>Open-Cycle Liquid Rocket Engine</h3>
+        <p class="summary">A simplified gas-generator (open-cycle) liquid rocket engine, modeled and assembled in SolidWorks. A gas generator drives a turbine that spins the fuel and oxidizer turbopumps on a common shaft. The propellants meet at the injector plate, burn in the combustion chamber, and expand through a bell nozzle. The turbine exhaust is dumped overboard, which is what makes the cycle "open", the same layout used on the Saturn V's F-1.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Role</dt><dd>Combustion chamber, injector plate, nozzle</dd></div>
+        <div><dt>Tools</dt><dd>SolidWorks parts, assembly, drawings</dd></div>
+        <div><dt>Assembly</dt><dd>13 line items, 30+ part files</dd></div>
+        <div><dt>Course</dt><dd>CAD project, Rutgers</dd></div>
+      </dl>
+    </div>
+    <div class="figs">
+      <figure class="fig w7 h-a"><button data-lb aria-label="Enlarge final assembly drawing"><img src="assets/img/rocket-drawing.webp" width="739" height="554" alt="Final assembly drawing with balloons and a 13-item bill of materials" loading="lazy"></button><figcaption><b>FIG 1.1</b>Final assembly drawing, BOM, scale 1:20</figcaption></figure>
+      <figure class="fig w5 h-a"><button data-lb aria-label="Enlarge turbopump and gas generator"><img src="assets/img/rocket-turbopump.webp" width="407" height="534" alt="Transparent view of the turbopump stack above the gas generator housing" loading="lazy"></button><figcaption><b>FIG 1.2</b>Turbopump stack and gas generator housing</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge nozzle comparison"><img src="assets/img/rocket-nozzle-compare.webp" width="423" height="316" alt="Modeled bell nozzle beside a photo of a real engine nozzle firing" loading="lazy"></button><figcaption><b>FIG 1.3</b>Modeled bell nozzle vs. a real engine (reference photo)</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge gas generator turbine"><img src="assets/img/rocket-turbine.webp" width="795" height="528" alt="Gas generator turbine part" loading="lazy"></button><figcaption><b>FIG 1.4</b>Gas generator turbine</figcaption></figure>
+    </div>
+    <ul class="points">
+      <li>Modeled the combustion chamber, injector plate and nozzle for efficient propellant mixing and high-pressure containment.</li>
+      <li>Analyzed the turbopump and cooling layout using fluid dynamics and structural analysis principles.</li>
+      <li>Brought thermodynamics, combustion and fluid dynamics together into one system-level model.</li>
+      <li>Routed the feed lines between tanks, pumps, gas generator and chamber. Getting every pipe to mate cleanly was the hardest part of the assembly.</li>
+    </ul>
+  </article>
+
   <article class="case" id="airfilter" data-tags="cad sim">
     <div class="case-top">
       <div>
-        <p class="label">DWG 01 · Design and Manufacturing I · Fall 2026</p>
+        <p class="label">DWG 02 · Design and Manufacturing I · Fall 2026</p>
         <h3>Liquid-Based Air Filtration System</h3>
         <p class="summary">Wildfire smoke is a growing indoor health risk, and filter-based purifiers need cartridges and wall power. This is a portable room air cleaner that catches smoke particles in a fine water spray instead. A steel tube spinning at 3000 rpm draws water up from a tub with no pump. The water leaves through small holes onto a 150 mm disc, which throws it off as droplets around 270 µm across. Those droplets sweep 1–10 µm particles to the housing wall, and the water drains back into the tub.</p>
       </div>
@@ -337,13 +365,13 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       <div class="stat"><b>$263</b><span>spent of a $700 budget</span></div>
     </div>
     <div class="figs">
-      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge prototype render"><img src="assets/img/air-render.webp" width="537" height="1400" alt="SolidWorks render of the prototype with clear housing, motor on top, spray disc and water tub" loading="lazy"></button><figcaption><b>FIG 1.1</b>Prototype assembly, housing drawn clear</figcaption></figure>
-      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge machined drive plug"><img src="assets/img/air-machined-plug.webp" width="640" height="640" alt="Machined steel drive plug beside the steel tube, both cross-drilled for a roll pin" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 1.2</b>Steel drive plug I machined on the lathe</figcaption></figure>
-      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge 3D-printed motor mount"><img src="assets/img/air-printed-mount.webp" width="640" height="640" alt="White PETG upper bearing support and motor mount finishing on a Bambu Lab printer" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 1.3</b>Motor mount I 3D printed in PETG</figcaption></figure>
-      <figure class="fig w7 h-b"><button data-lb aria-label="Enlarge spray simulation"><img src="assets/img/air-spray-cfd.webp" width="1000" height="778" alt="ANSYS Fluent droplet paths thrown off the spinning disc rims" loading="lazy"></button><figcaption><b>FIG 1.4</b>Fluent spray simulation, droplet paths from the disc</figcaption></figure>
-      <figure class="fig w5 h-b"><button data-lb aria-label="Enlarge water lift simulation"><img src="assets/img/air-tube-cfd.webp" width="1388" height="1214" alt="CFD sections of water rising in the spinning tube with and without the anti-vortex ribs" loading="lazy"></button><figcaption><b>FIG 1.5</b>Water held in the tube, without and with ribs</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge lift chart"><img src="assets/img/air-lift-chart.webp" width="1272" height="636" alt="Chart of water lift height against tube speed, reaching 0.48 m at 3000 rpm" loading="lazy"></button><figcaption><b>FIG 1.6</b>Water lift vs. tube speed</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge assembly photo"><img src="assets/img/air-assembly.webp" width="1050" height="1400" alt="Steel tube standing in the printed bearing support during test fitting" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 1.7</b>Tube and bearing support test fit</figcaption></figure>
+      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge prototype render"><img src="assets/img/air-render.webp" width="537" height="1400" alt="SolidWorks render of the prototype with clear housing, motor on top, spray disc and water tub" loading="lazy"></button><figcaption><b>FIG 2.1</b>Prototype assembly, housing drawn clear</figcaption></figure>
+      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge machined drive plug"><img src="assets/img/air-machined-plug.webp" width="640" height="640" alt="Machined steel drive plug beside the steel tube, both cross-drilled for a roll pin" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 2.2</b>Steel drive plug I machined on the lathe</figcaption></figure>
+      <figure class="fig w4 h-a"><button data-lb aria-label="Enlarge 3D-printed motor mount"><img src="assets/img/air-printed-mount.webp" width="640" height="640" alt="White PETG upper bearing support and motor mount finishing on a Bambu Lab printer" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 2.3</b>Motor mount I 3D printed in PETG</figcaption></figure>
+      <figure class="fig w7 h-b"><button data-lb aria-label="Enlarge spray simulation"><img src="assets/img/air-spray-cfd.webp" width="1000" height="778" alt="ANSYS Fluent droplet paths thrown off the spinning disc rims" loading="lazy"></button><figcaption><b>FIG 2.4</b>Fluent spray simulation, droplet paths from the disc</figcaption></figure>
+      <figure class="fig w5 h-b"><button data-lb aria-label="Enlarge water lift simulation"><img src="assets/img/air-tube-cfd.webp" width="1388" height="1214" alt="CFD sections of water rising in the spinning tube with and without the anti-vortex ribs" loading="lazy"></button><figcaption><b>FIG 2.5</b>Water held in the tube, without and with ribs</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge lift chart"><img src="assets/img/air-lift-chart.webp" width="1272" height="636" alt="Chart of water lift height against tube speed, reaching 0.48 m at 3000 rpm" loading="lazy"></button><figcaption><b>FIG 2.6</b>Water lift vs. tube speed</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge assembly photo"><img src="assets/img/air-assembly.webp" width="1050" height="1400" alt="Steel tube standing in the printed bearing support during test fitting" style="object-fit:cover" loading="lazy"></button><figcaption><b>FIG 2.7</b>Tube and bearing support test fit</figcaption></figure>
     </div>
     <ul class="points">
       <li>I machined the steel drive plug on a lathe from 12L14 bar. It joins the tube to the motor's jaw coupling and is cross-drilled for a roll pin, then bonded with Loctite so it can't slip under start-stop torque.</li>
@@ -353,67 +381,10 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
     </ul>
   </article>
 
-  <article class="case" id="curl" data-tags="sim">
-    <div class="case-top">
-      <div>
-        <p class="label">DWG 02 · Design of Mechanisms · Fall 2026</p>
-        <h3>Preacher Curl Four-Bar Linkage</h3>
-        <p class="summary">Commercial curl machines use cams and pulleys. We designed a pin-jointed four-bar linkage that needs only bars and fasteners, so it could be built at home. Each team member proposed a geometry using the same fixed links: an 18 in handle (average forearm length), a 48 in weight arm, a 24 in ground link, and 135° of handle rotation. We compared the designs on handle force, weight travel and transmission angle to choose the best one.</p>
-      </div>
-      <dl class="spec">
-        <div><dt>Type</dt><dd>Grashof crank-rocker, 1 DOF</dd></div>
-        <div><dt>Load</dt><dd>10 kg at end of 48 in arm</dd></div>
-        <div><dt>Motion</dt><dd>135° handle in 1.5 s</dd></div>
-        <div><dt>Tools</dt><dd>PMKS+, MATLAB, hand analysis</dd></div>
-      </dl>
-    </div>
-    <div class="figs">
-      <figure class="fig w6 h-a"><video src="assets/video/curl-selected.mp4" poster="assets/img/curl-selected-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animation of the selected linkage through the curl"></video><figcaption><b>FIG 2.1</b>Selected design through the full curl (PMKS+)</figcaption></figure>
-      <figure class="fig w6 h-a"><video src="assets/video/curl-aryan.mp4" poster="assets/img/curl-aryan-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animation of Aryan's proposed linkage geometry"></video><figcaption><b>FIG 2.2</b>My proposed geometry: a = 3 in, b = 33 in, c = 37 in</figcaption></figure>
-      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge handle force chart"><img src="assets/img/curl-force.webp" width="480" height="371" alt="Handle force through the curl for all four designs compared with a 22 lbf dumbbell" loading="lazy"></button><figcaption><b>FIG 2.3</b>Handle force, all four designs</figcaption></figure>
-      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge transmission angle chart"><img src="assets/img/curl-transmission.webp" width="470" height="377" alt="Transmission angle through the curl for all four designs against a 40 degree limit" loading="lazy"></button><figcaption><b>FIG 2.4</b>Transmission angle vs. 40° limit</figcaption></figure>
-      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge torque chart"><img src="assets/img/curl-torque.webp" width="466" height="367" alt="Resisting torque at the elbow for the refined linkage compared with a free barbell" loading="lazy"></button><figcaption><b>FIG 2.5</b>Elbow torque: linkage vs. free barbell</figcaption></figure>
-    </div>
-    <ul class="points">
-      <li>Solved the loop-closure equation and its derivatives for position, velocity and acceleration, and confirmed one degree of freedom with Gruebler's equation.</li>
-      <li>Found the handle force from a power balance. The selected design peaks at 23.8 lbf early in the curl and drops to 6.8 lbf at the top.</li>
-      <li>My geometry kept the weight arm to about 13° of swing, with elbow torque between 4.4 and 12.2 N·m. Its transmission angle sat near the 40° limit, though, so it was not chosen.</li>
-      <li>Ruled out one design because it reversed at 119° of handle rotation, which would throw the handle at the user.</li>
-    </ul>
-  </article>
-
-  <article class="case" id="rocket" data-tags="cad sim">
-    <div class="case-top">
-      <div>
-        <p class="label">DWG 03</p>
-        <h3>Open-Cycle Liquid Rocket Engine</h3>
-        <p class="summary">A simplified gas-generator (open-cycle) liquid rocket engine, modeled and assembled in SolidWorks. A gas generator drives a turbine that spins the fuel and oxidizer turbopumps on a common shaft. The propellants meet at the injector plate, burn in the combustion chamber, and expand through a bell nozzle. The turbine exhaust is dumped overboard, which is what makes the cycle "open", the same layout used on the Saturn V's F-1.</p>
-      </div>
-      <dl class="spec">
-        <div><dt>Role</dt><dd>Combustion chamber, injector plate, nozzle</dd></div>
-        <div><dt>Tools</dt><dd>SolidWorks parts, assembly, drawings</dd></div>
-        <div><dt>Assembly</dt><dd>13 line items, 30+ part files</dd></div>
-        <div><dt>Course</dt><dd>CAD project, Rutgers</dd></div>
-      </dl>
-    </div>
-    <div class="figs">
-      <figure class="fig w7 h-a"><button data-lb aria-label="Enlarge final assembly drawing"><img src="assets/img/rocket-drawing.webp" width="739" height="554" alt="Final assembly drawing with balloons and a 13-item bill of materials" loading="lazy"></button><figcaption><b>FIG 3.1</b>Final assembly drawing, BOM, scale 1:20</figcaption></figure>
-      <figure class="fig w5 h-a"><button data-lb aria-label="Enlarge turbopump and gas generator"><img src="assets/img/rocket-turbopump.webp" width="407" height="534" alt="Transparent view of the turbopump stack above the gas generator housing" loading="lazy"></button><figcaption><b>FIG 3.2</b>Turbopump stack and gas generator housing</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge nozzle comparison"><img src="assets/img/rocket-nozzle-compare.webp" width="423" height="316" alt="Modeled bell nozzle beside a photo of a real engine nozzle firing" loading="lazy"></button><figcaption><b>FIG 3.3</b>Modeled bell nozzle vs. a real engine (reference photo)</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge gas generator turbine"><img src="assets/img/rocket-turbine.webp" width="795" height="528" alt="Gas generator turbine part" loading="lazy"></button><figcaption><b>FIG 3.4</b>Gas generator turbine</figcaption></figure>
-    </div>
-    <ul class="points">
-      <li>Modeled the combustion chamber, injector plate and nozzle for efficient propellant mixing and high-pressure containment.</li>
-      <li>Analyzed the turbopump and cooling layout using fluid dynamics and structural analysis principles.</li>
-      <li>Brought thermodynamics, combustion and fluid dynamics together into one system-level model.</li>
-      <li>Routed the feed lines between tanks, pumps, gas generator and chamber. Getting every pipe to mate cleanly was the hardest part of the assembly.</li>
-    </ul>
-  </article>
-
   <article class="case" id="gimbal" data-tags="cad sim">
     <div class="case-top">
       <div>
-        <p class="label">DWG 04 · Design of Mechanical Components · Spring 2026</p>
+        <p class="label">DWG 03 · Design of Mechanical Components · Spring 2026</p>
         <h3>Economical Gimbal System</h3>
         <p class="summary">Handheld gimbals are either expensive or tied to one device. We designed a multi-axis camera and phone gimbal that can be 3D-printed in ABS with standard hardware. It went from rough sketches to SolidWorks, was redesigned in Fusion 360, and was finalized in SolidWorks with GD&amp;T on the critical mating features.</p>
       </div>
@@ -425,10 +396,10 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       </dl>
     </div>
     <div class="figs">
-      <figure class="fig w6 h-a"><video src="assets/video/gimbal-motion.mp4" poster="assets/img/gimbal-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Motion study showing gimbal pitch and yaw rotation"></video><figcaption><b>FIG 4.1</b>Motion study: axis rotation and pitch kinematics</figcaption></figure>
-      <figure class="fig w6 h-a"><button data-lb aria-label="Enlarge FEA result"><img src="assets/img/gimbal-fea.webp" width="1089" height="997" alt="SolidWorks Simulation von Mises stress plot of the gimbal mount" loading="lazy"></button><figcaption><b>FIG 4.2</b>SolidWorks Simulation, von Mises stress</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge pitch arm drawing"><img src="assets/img/gimbal-drawing-pitch.webp" width="1400" height="803" alt="Detail drawing of the pitch arm with GD&amp;T callouts" loading="lazy"></button><figcaption><b>FIG 4.3</b>Pitch arm drawing with GD&amp;T</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge yaw arm drawing"><img src="assets/img/gimbal-drawing-yaw.webp" width="1400" height="803" alt="Detail drawing of the yaw arm with GD&amp;T callouts" loading="lazy"></button><figcaption><b>FIG 4.4</b>Yaw arm drawing with GD&amp;T</figcaption></figure>
+      <figure class="fig w6 h-a"><video src="assets/video/gimbal-motion.mp4" poster="assets/img/gimbal-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Motion study showing gimbal pitch and yaw rotation"></video><figcaption><b>FIG 3.1</b>Motion study: axis rotation and pitch kinematics</figcaption></figure>
+      <figure class="fig w6 h-a"><button data-lb aria-label="Enlarge FEA result"><img src="assets/img/gimbal-fea.webp" width="1089" height="997" alt="SolidWorks Simulation von Mises stress plot of the gimbal mount" loading="lazy"></button><figcaption><b>FIG 3.2</b>SolidWorks Simulation, von Mises stress</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge pitch arm drawing"><img src="assets/img/gimbal-drawing-pitch.webp" width="1400" height="803" alt="Detail drawing of the pitch arm with GD&amp;T callouts" loading="lazy"></button><figcaption><b>FIG 3.3</b>Pitch arm drawing with GD&amp;T</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge yaw arm drawing"><img src="assets/img/gimbal-drawing-yaw.webp" width="1400" height="803" alt="Detail drawing of the yaw arm with GD&amp;T callouts" loading="lazy"></button><figcaption><b>FIG 3.4</b>Yaw arm drawing with GD&amp;T</figcaption></figure>
     </div>
     <div class="stats">
       <div class="stat"><b>$8.78</b><span>material cost per gimbal</span></div>
@@ -447,7 +418,7 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
   <article class="case" id="cpu" data-tags="sim">
     <div class="case-top">
       <div>
-        <p class="label">DWG 05 · Multiphysics Simulations · Spring 2026</p>
+        <p class="label">DWG 04 · Multiphysics Simulations · Spring 2026</p>
         <h3>CPU Heat Sink Fin Study</h3>
         <p class="summary">Which matters more for a CPU heat sink, fin shape or fin material? We tested both together in ANSYS. A 2D CFD model validated the convective heat transfer coefficient against published values. That coefficient then fed 3D steady-state thermal and flow simulations of four materials and three pin-fin geometries in a ducted airflow.</p>
       </div>
@@ -464,10 +435,10 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       <div class="stat"><b>12</b><span>material and geometry combinations</span></div>
     </div>
     <div class="figs">
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge temperature contour"><img src="assets/img/cpu-temp-copper.webp" width="594" height="390" alt="Steady-state temperature contour of air flowing past a copper heat sink" loading="lazy"></button><figcaption><b>FIG 5.1</b>Temperature contour, copper, rectangular fins</figcaption></figure>
-      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge velocity contour"><img src="assets/img/cpu-velocity.webp" width="620" height="401" alt="Velocity contour of air through the heat sink fins" loading="lazy"></button><figcaption><b>FIG 5.2</b>Velocity contour through the fin array</figcaption></figure>
-      <figure class="fig w7 h-b"><button data-lb aria-label="Enlarge results chart"><img src="assets/img/cpu-chart.webp" width="936" height="609" alt="Line chart of maximum base temperature by material for circular, rectangular and triangular fins" loading="lazy"></button><figcaption><b>FIG 5.3</b>Max base temperature vs. material, by fin shape</figcaption></figure>
-      <figure class="fig w5 h-b"><button data-lb aria-label="Enlarge mesh"><img src="assets/img/cpu-mesh.webp" width="531" height="534" alt="Tetrahedral mesh on the heat sink fins" loading="lazy"></button><figcaption><b>FIG 5.4</b>Heat sink mesh, refined by convergence study</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge temperature contour"><img src="assets/img/cpu-temp-copper.webp" width="594" height="390" alt="Steady-state temperature contour of air flowing past a copper heat sink" loading="lazy"></button><figcaption><b>FIG 4.1</b>Temperature contour, copper, rectangular fins</figcaption></figure>
+      <figure class="fig w6 h-b"><button data-lb aria-label="Enlarge velocity contour"><img src="assets/img/cpu-velocity.webp" width="620" height="401" alt="Velocity contour of air through the heat sink fins" loading="lazy"></button><figcaption><b>FIG 4.2</b>Velocity contour through the fin array</figcaption></figure>
+      <figure class="fig w7 h-b"><button data-lb aria-label="Enlarge results chart"><img src="assets/img/cpu-chart.webp" width="936" height="609" alt="Line chart of maximum base temperature by material for circular, rectangular and triangular fins" loading="lazy"></button><figcaption><b>FIG 4.3</b>Max base temperature vs. material, by fin shape</figcaption></figure>
+      <figure class="fig w5 h-b"><button data-lb aria-label="Enlarge mesh"><img src="assets/img/cpu-mesh.webp" width="531" height="534" alt="Tetrahedral mesh on the heat sink fins" loading="lazy"></button><figcaption><b>FIG 4.4</b>Heat sink mesh, refined by convergence study</figcaption></figure>
     </div>
     <ul class="points">
       <li>Ran a mesh convergence study on maximum temperature before trusting any results.</li>
@@ -476,6 +447,35 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       <li>Kept boundary conditions identical across all runs so materials and shapes could be compared directly.</li>
     </ul>
     <div class="links"><a href="assets/docs/CPU-Cooling-Fins-Report.pdf" target="_blank" rel="noopener">Read the full report (PDF)</a></div>
+  </article>
+
+  <article class="case" id="curl" data-tags="sim">
+    <div class="case-top">
+      <div>
+        <p class="label">DWG 05 · Design of Mechanisms · Fall 2026</p>
+        <h3>Preacher Curl Four-Bar Linkage</h3>
+        <p class="summary">Commercial curl machines use cams and pulleys. We designed a pin-jointed four-bar linkage that needs only bars and fasteners, so it could be built at home. Each team member proposed a geometry using the same fixed links: an 18 in handle (average forearm length), a 48 in weight arm, a 24 in ground link, and 135° of handle rotation. We compared the designs on handle force, weight travel and transmission angle to choose the best one.</p>
+      </div>
+      <dl class="spec">
+        <div><dt>Type</dt><dd>Grashof crank-rocker, 1 DOF</dd></div>
+        <div><dt>Load</dt><dd>10 kg at end of 48 in arm</dd></div>
+        <div><dt>Motion</dt><dd>135° handle in 1.5 s</dd></div>
+        <div><dt>Tools</dt><dd>PMKS+, MATLAB, hand analysis</dd></div>
+      </dl>
+    </div>
+    <div class="figs">
+      <figure class="fig w6 h-a"><video src="assets/video/curl-selected.mp4" poster="assets/img/curl-selected-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animation of the selected linkage through the curl"></video><figcaption><b>FIG 5.1</b>Selected design through the full curl (PMKS+)</figcaption></figure>
+      <figure class="fig w6 h-a"><video src="assets/video/curl-aryan.mp4" poster="assets/img/curl-aryan-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Animation of Aryan's proposed linkage geometry"></video><figcaption><b>FIG 5.2</b>My proposed geometry: a = 3 in, b = 33 in, c = 37 in</figcaption></figure>
+      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge handle force chart"><img src="assets/img/curl-force.webp" width="480" height="371" alt="Handle force through the curl for all four designs compared with a 22 lbf dumbbell" loading="lazy"></button><figcaption><b>FIG 5.3</b>Handle force, all four designs</figcaption></figure>
+      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge transmission angle chart"><img src="assets/img/curl-transmission.webp" width="470" height="377" alt="Transmission angle through the curl for all four designs against a 40 degree limit" loading="lazy"></button><figcaption><b>FIG 5.4</b>Transmission angle vs. 40° limit</figcaption></figure>
+      <figure class="fig w4 h-b"><button data-lb aria-label="Enlarge torque chart"><img src="assets/img/curl-torque.webp" width="466" height="367" alt="Resisting torque at the elbow for the refined linkage compared with a free barbell" loading="lazy"></button><figcaption><b>FIG 5.5</b>Elbow torque: linkage vs. free barbell</figcaption></figure>
+    </div>
+    <ul class="points">
+      <li>Solved the loop-closure equation and its derivatives for position, velocity and acceleration, and confirmed one degree of freedom with Gruebler's equation.</li>
+      <li>Found the handle force from a power balance. The selected design peaks at 23.8 lbf early in the curl and drops to 6.8 lbf at the top.</li>
+      <li>My geometry kept the weight arm to about 13° of swing, with elbow torque between 4.4 and 12.2 N·m. Its transmission angle sat near the 40° limit, though, so it was not chosen.</li>
+      <li>Ruled out one design because it reversed at 119° of handle rotation, which would throw the handle at the user.</li>
+    </ul>
   </article>
 
   <article class="case" id="turret" data-tags="mech">
@@ -541,6 +541,7 @@ footer .wrap { padding-block: 22px; color: var(--ink-2); font-size: 0.85rem; dis
       <figure class="fig w12" style="height:auto"><button data-lb aria-label="Enlarge wheel loader render"><img src="assets/img/wheel-loader.webp" width="1150" height="807" alt="Wheel loader render with bucket and boom linkage" style="max-height:560px;margin:auto" loading="lazy"></button><figcaption><b>FIG 8.1</b>Top-level assembly</figcaption></figure>
     </div>
   </article>
+
 </section>
 
 <section class="sec" id="experience">
